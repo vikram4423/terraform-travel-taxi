@@ -1,0 +1,14 @@
+<%
+    String username = (String) session.getAttribute("username");
+    if (username == null) {
+        response.sendRedirect("login.jsp");
+    }
+%>
+<!DOCTYPE html>
+<html>
+<head><title>Welcome</title></head>
+<body>
+<h2>Welcome, <%= username %>!</h2>
+<a href="logout.jsp">Logout</a>
+</body>
+</html>
